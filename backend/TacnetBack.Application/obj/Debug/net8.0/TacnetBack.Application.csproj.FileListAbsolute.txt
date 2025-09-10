@@ -1,0 +1,15 @@
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\bin\Debug\net8.0\TacnetBack.Application.deps.json
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\bin\Debug\net8.0\TacnetBack.Application.dll
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\bin\Debug\net8.0\TacnetBack.Application.pdb
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\bin\Debug\net8.0\TacnetBack.Domain.dll
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\bin\Debug\net8.0\TacnetBack.Domain.pdb
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\obj\Debug\net8.0\TacnetBack.Application.csproj.AssemblyReference.cache
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\obj\Debug\net8.0\TacnetBack.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\obj\Debug\net8.0\TacnetBack.Application.AssemblyInfoInputs.cache
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\obj\Debug\net8.0\TacnetBack.Application.AssemblyInfo.cs
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\obj\Debug\net8.0\TacnetBack.Application.csproj.CoreCompileInputs.cache
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\obj\Debug\net8.0\TacnetBa.8D5BBA4E.Up2Date
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\obj\Debug\net8.0\TacnetBack.Application.dll
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\obj\Debug\net8.0\refint\TacnetBack.Application.dll
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\obj\Debug\net8.0\TacnetBack.Application.pdb
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Application\obj\Debug\net8.0\ref\TacnetBack.Application.dll

@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "TacnetBack.Application/1.0.0": {
+        "dependencies": {
+          "TacnetBack.Domain": "1.0.0"
+        },
+        "runtime": {
+          "TacnetBack.Application.dll": {}
+        }
+      },
+      "TacnetBack.Domain/1.0.0": {
+        "runtime": {
+          "TacnetBack.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TacnetBack.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TacnetBack.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

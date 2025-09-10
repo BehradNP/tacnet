@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30114.105
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TacnetBack.Api", "TacnetBack.Api\TacnetBack.Api.csproj", "{EFDA6E42-5903-4D1F-86D3-6BACB59BB2C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TacnetBack.Application", "TacnetBack.Application\TacnetBack.Application.csproj", "{D6A5BF2A-F93C-4DBD-8725-480D1AB2F0F2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TacnetBack.Domain", "TacnetBack.Domain\TacnetBack.Domain.csproj", "{F5748DD1-08EC-48D0-8B4C-F267F598F755}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TacnetBack.Infrastructure", "TacnetBack.Infrastructure\TacnetBack.Infrastructure.csproj", "{08657802-BA5F-41E8-AFF6-84BD134DE972}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFDA6E42-5903-4D1F-86D3-6BACB59BB2C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFDA6E42-5903-4D1F-86D3-6BACB59BB2C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFDA6E42-5903-4D1F-86D3-6BACB59BB2C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFDA6E42-5903-4D1F-86D3-6BACB59BB2C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6A5BF2A-F93C-4DBD-8725-480D1AB2F0F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6A5BF2A-F93C-4DBD-8725-480D1AB2F0F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6A5BF2A-F93C-4DBD-8725-480D1AB2F0F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6A5BF2A-F93C-4DBD-8725-480D1AB2F0F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5748DD1-08EC-48D0-8B4C-F267F598F755}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5748DD1-08EC-48D0-8B4C-F267F598F755}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5748DD1-08EC-48D0-8B4C-F267F598F755}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5748DD1-08EC-48D0-8B4C-F267F598F755}.Release|Any CPU.Build.0 = Release|Any CPU
+		{08657802-BA5F-41E8-AFF6-84BD134DE972}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08657802-BA5F-41E8-AFF6-84BD134DE972}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08657802-BA5F-41E8-AFF6-84BD134DE972}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08657802-BA5F-41E8-AFF6-84BD134DE972}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

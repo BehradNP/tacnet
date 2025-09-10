@@ -1,0 +1,11 @@
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\bin\Debug\net6.0\TacnetBack.Domain.deps.json
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\bin\Debug\net6.0\TacnetBack.Domain.dll
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\bin\Debug\net6.0\ref\TacnetBack.Domain.dll
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\bin\Debug\net6.0\TacnetBack.Domain.pdb
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\obj\Debug\net6.0\TacnetBack.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\obj\Debug\net6.0\TacnetBack.Domain.AssemblyInfoInputs.cache
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\obj\Debug\net6.0\TacnetBack.Domain.AssemblyInfo.cs
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\obj\Debug\net6.0\TacnetBack.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\obj\Debug\net6.0\TacnetBack.Domain.dll
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\obj\Debug\net6.0\ref\TacnetBack.Domain.dll
+C:\Users\Arshin Sarmadi\Desktop\IT3\backend\TacnetBack.Domain\obj\Debug\net6.0\TacnetBack.Domain.pdb

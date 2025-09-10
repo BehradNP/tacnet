@@ -1,0 +1,26 @@
+{
+  "Version": 1,
+  "ProjectMap": {
+    "f5748dd1-08ec-48d0-8b4c-f267f598f755": {
+      "ProjectGuid": "f5748dd1-08ec-48d0-8b4c-f267f598f755",
+      "DisplayName": "TacnetBack.Domain",
+      "ColorIndex": 0
+    },
+    "08657802-ba5f-41e8-aff6-84bd134de972": {
+      "ProjectGuid": "08657802-ba5f-41e8-aff6-84bd134de972",
+      "DisplayName": "TacnetBack.Infrastructure",
+      "ColorIndex": 1
+    },
+    "d6a5bf2a-f93c-4dbd-8725-480d1ab2f0f2": {
+      "ProjectGuid": "d6a5bf2a-f93c-4dbd-8725-480d1ab2f0f2",
+      "DisplayName": "TacnetBack.Application",
+      "ColorIndex": 2
+    },
+    "efda6e42-5903-4d1f-86d3-6bacb59bb2c3": {
+      "ProjectGuid": "efda6e42-5903-4d1f-86d3-6bacb59bb2c3",
+      "DisplayName": "TacnetBack.Api",
+      "ColorIndex": 3
+    }
+  },
+  "NextColorIndex": 4
+}
